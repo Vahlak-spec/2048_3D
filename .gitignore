@@ -1,0 +1,10 @@
+﻿.vs
+Library
+Logs
+obj
+ProjectSettings
+Temp
+UserSettings
+2048_3D.sln
+Assembly-CSharp.csproj
+.vsconfig
